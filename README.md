@@ -2,7 +2,9 @@
 
 Bayesian analysis of national bias in ISU ice dancing judging for the 2025-26 season, including the 2026 Milan Olympics.
 
-Uses hierarchical Bayesian models in PyMC to estimate per-country home-bias in PCS scoring across 13 senior international events. An experimental MFRM with latent skater ability is included (`06_model_mfrm.py`) but did not converge adequately — the primary models use z-scoring to remove skater ability rather than estimating it as a latent facet.
+Uses hierarchical Bayesian models in PyMC to estimate per-country home-bias in PCS scoring across 13 senior international events.
+
+An experimental MFRM with latent skater ability is included but did not converge adequately due to the skater ability facet — the primary models use z-scoring to remove skater ability rather than estimating it as a latent facet.
 
 ## Key Finding
 
