@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# API keys
+.env
+
+# Editorial drafts (reviews, tiktok scripts, fact checks)
+output/markdown/
+
+# MCMC model traces (large, reproducible from pipeline)
+output/*.nc
+
+# Generated data files (reproducible from 01_prepare_data.py)
+data/pcs_observations.parquet
+data/tss_observations.parquet
+data/coords.json
